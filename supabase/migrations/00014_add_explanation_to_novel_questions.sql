@@ -1,0 +1,1 @@
+ALTER TABLE novel_questions ADD COLUMN IF NOT EXISTS explanation TEXT;
